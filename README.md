@@ -1,5 +1,4 @@
 <div align="center">
-
     <!-- Dinamik Yazı Efekti (Typing SVG) -->
     <a href="https://ibrahimcevruk.com">
       <img
@@ -8,9 +7,7 @@
       87evr%C3%BCk+%F0%9F%91%8B;Teknik+SEO+%26+Yaz%C4%B1l%C4%B1m+Mimar%C4%B1;Y%C3%BCksek+Perf
       ormansl%C4%B1+Web+%26+Mobil+Sistemler" alt="Typing SVG" />
     </a>
-
     <br />
-
     <!-- Sosyal Medya & İletişim Rozetleri -->
     <p align="center">
       <a href="https://ibrahimcevruk.com" target="_blank">
