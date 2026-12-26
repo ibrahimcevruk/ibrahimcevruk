@@ -5,21 +5,25 @@
 <p align="center">
 <a href="https://ibrahimcevruk.com" target="_blank"><img src="https://img.shields.io/badge/Website-ibrahimcevruk.com-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 <a href="https://www.youtube.com/@php.dersleri" target="_blank"><img src="https://img.shields.io/badge/YouTube-%40php.dersleri-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="https://www.udemy.com/user/ibrahim-cevruk-3" target="_blank"><img src="https://img.shields.io/badge/Udemy-E%C4%9Fitimlerim-A435F0?style=for-the-badge&logo=udemy&logoColor=white" alt="Udemy" /></a>
 <a href="https://www.linkedin.com/in/ibrahimcevruk" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-ibrahimcevruk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <img src="https://komarev.com/ghpvc/?username=ibrahimcevruk&color=0ea5e9&style=for-the-badge&label=PROFIL+GORUNTULEME" alt="Profile Views" />
 </p>
 
 ---
 
-### 👨‍💻 Hakkımda & Yazılım Alanım
+### 👨‍💻 Hakkımda
 
-Merhaba! Ben **İbrahim Çevrük**. Full-stack web geliştirme, özel yazılım mimarileri ve teknik SEO alanlarında çalışan bir **Yazılım Geliştirici & Teknik SEO Mimarıyım**.
+Merhaba! Ben **İbrahim Çevrük**. Güçlü yazılım mimarilerini arama motoru optimizasyonuyla birleştiren bir **Yazılım Geliştirici & Teknik SEO Mimarıyım**. Hem ölçeklenebilir sistemler kodluyor hem de bu sistemlerin arama motorlarında maksimum performansla çalışmasını sağlıyorum.
 
-- 💻 **Yazılım Geliştirme:** PHP ve modern JavaScript/TypeScript ekosistemi başta olmak üzere ölçeklenebilir web uygulamaları, özel CMS/altyapılar, otomasyon araçları ve mobil takip sistemleri geliştiriyorum.
-- 🚀 **Teknik SEO & Performans:** Arama motorlarıyla %100 uyumlu mimariler, Core Web Vitals ve hız optimizasyonu üzerine çalışıyorum.
-- 📚 **Kitap & Eğitim:** PHP alanında basılı/yayınlanmış kitap yazdım; **Udemy** üzerindeki eğitim setlerim ve [YouTube (@php.dersleri)](https://www.youtube.com/@php.dersleri) kanalımla binlerce geliştiriciye ulaşıyorum.
-- 🎤 **Konferans & Topluluk:** Çeşitli **üniversite yazılım konferanslarına** katılarak yazılım geliştirme, kariyer ve web teknolojileri üzerine deneyimlerimi paylaştım.
-- ✍️ **İçerik & Paylaşım:** [ibrahimcevruk.com](https://ibrahimcevruk.com) üzerinden yazılım mimarisi ve teknik SEO üzerine vaka analizleri ve rehberler yayınlıyorum.
+### 🎯 Uzmanlık Alanlarım
+
+| 💻 Yazılım Geliştirme | 🚀 Teknik SEO & Performans | 📚 Eğitim, Kitap & Topluluk |
+| :--- | :--- | :--- |
+| Full-Stack Web Uygulamaları | Teknik SEO Mimarisi | **"Her Yönüyle PHP"** Kitap Yazarı |
+| PHP & JavaScript / TypeScript | Core Web Vitals & Hız | [Udemy Eğitim Setleri](https://www.udemy.com/user/ibrahim-cevruk-3) |
+| Özel CMS, API & Otomasyonlar | Tarama & İndeksleme Optimizasyonu | [YouTube (@php.dersleri)](https://www.youtube.com/@php.dersleri) |
+| Mobil Uygulama & Takip Sistemleri | Yapısal Veri (Schema) Kurguları | Üniversite Yazılım Konferansları |
 
 ---
 
@@ -29,7 +33,7 @@ Yazılım ve içerik üretimi serüvenim, başta kendime dijital bir iz bırakma
 
 - 🎬 **İlk Video (23.10.2011 - 15:56):** PHP kategorisinde `echo` ve `print` komutlarının kullanımıyla ilk eğitim videomu yayınladım.
 - 💡 **Anlatım Felsefem:** Konuyu ilk kez öğrenenleri düşünerek her detayı sade ve anlaşılır bir dille aktarmaya odaklandım. Gelen güzel geri dönüşlerle bu yaklaşımın ne kadar doğru olduğunu gördüm.
-- 🌱 **Büyüme & Gelişim:** İlgi arttıkça PHP'nin yanına yeni yazılım kategorileri, **Udemy eğitim setleri**, **PHP kitabı** ve **üniversite konferansları** eklendi; kullanıcı deneyimini güncel tutmak için defalarca yeni temalar ve altyapılar geliştirdim. *"Tek kişilik dev kadro"* olarak çıktığım bu yolda hâlâ hem kod yazmaya hem de bildiklerimi paylaşmaya devam ediyorum.
+- 🌱 **Büyüme & Gelişim:** İlgi arttıkça PHP'nin yanına yeni yazılım kategorileri, **Udemy eğitim setleri**, **"Her Yönüyle PHP"** kitabım ve **üniversite yazılım konferansları** eklendi; kullanıcı deneyimini güncel tutmak için defalarca yeni temalar ve altyapılar geliştirdim. *"Tek kişilik dev kadro"* olarak çıktığım bu yolda hâlâ hem kod yazmaya hem de bildiklerimi paylaşmaya devam ediyorum.
 
 ---
 
