@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://ibrahimcevruk.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Merhaba%2C+Ben+%C4%B0brahim+%C3%87evr%C3%BCk;Yaz%C4%B1l%C4%B1m+Geli%C5%9Ftirici+%26+Teknik+SEO+Mimar%C4%B1;2011%27den+Beri+%C3%9Ccretsiz+Yaz%C4%B1l%C4%B1m+E%C4%9Fitimleri" alt="Typing SVG" /></a>
+<a href="https://ibrahimcevruk.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Merhaba%2C+Ben+%C4%B0brahim+%C3%87evr%C3%BCk;Yaz%C4%B1l%C4%B1m+Geli%C5%9Ftirici+%26+Teknik+SEO+Mimar%C4%B1;Yazar%2C+E%C4%9Fitmen+%26+Konferans+Konu%C5%9Fmac%C4%B1s%C4%B1" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
@@ -17,7 +17,9 @@ Merhaba! Ben **İbrahim Çevrük**. Full-stack web geliştirme, özel yazılım 
 
 - 💻 **Yazılım Geliştirme:** PHP ve modern JavaScript/TypeScript ekosistemi başta olmak üzere ölçeklenebilir web uygulamaları, özel CMS/altyapılar, otomasyon araçları ve mobil takip sistemleri geliştiriyorum.
 - 🚀 **Teknik SEO & Performans:** Arama motorlarıyla %100 uyumlu mimariler, Core Web Vitals ve hız optimizasyonu üzerine çalışıyorum.
-- 🎥 **Eğitim & İçerik:** [YouTube (@php.dersleri)](https://www.youtube.com/@php.dersleri) kanalı ve [ibrahimcevruk.com](https://ibrahimcevruk.com) üzerinden yazılım, PHP, web geliştirme ve teknik SEO üzerine rehberler ve vaka analizleri paylaşıyorum.
+- 📚 **Kitap & Eğitim:** PHP alanında basılı/yayınlanmış kitap yazdım; **Udemy** üzerindeki eğitim setlerim ve [YouTube (@php.dersleri)](https://www.youtube.com/@php.dersleri) kanalımla binlerce geliştiriciye ulaşıyorum.
+- 🎤 **Konferans & Topluluk:** Çeşitli **üniversite yazılım konferanslarına** katılarak yazılım geliştirme, kariyer ve web teknolojileri üzerine deneyimlerimi paylaştım.
+- ✍️ **İçerik & Paylaşım:** [ibrahimcevruk.com](https://ibrahimcevruk.com) üzerinden yazılım mimarisi ve teknik SEO üzerine vaka analizleri ve rehberler yayınlıyorum.
 
 ---
 
@@ -27,7 +29,7 @@ Yazılım ve içerik üretimi serüvenim, başta kendime dijital bir iz bırakma
 
 - 🎬 **İlk Video (23.10.2011 - 15:56):** PHP kategorisinde `echo` ve `print` komutlarının kullanımıyla ilk eğitim videomu yayınladım.
 - 💡 **Anlatım Felsefem:** Konuyu ilk kez öğrenenleri düşünerek her detayı sade ve anlaşılır bir dille aktarmaya odaklandım. Gelen güzel geri dönüşlerle bu yaklaşımın ne kadar doğru olduğunu gördüm.
-- 🌱 **Büyüme & Gelişim:** İlgi arttıkça PHP'nin yanına yeni yazılım kategorileri eklendi, kullanıcı deneyimini güncel tutmak için defalarca yeni temalar ve altyapılar geliştirdim. *"Tek kişilik dev kadro"* olarak çıktığım bu yolda hâlâ hem kod yazmaya hem de bildiklerimi paylaşmaya devam ediyorum.
+- 🌱 **Büyüme & Gelişim:** İlgi arttıkça PHP'nin yanına yeni yazılım kategorileri, **Udemy eğitim setleri**, **PHP kitabı** ve **üniversite konferansları** eklendi; kullanıcı deneyimini güncel tutmak için defalarca yeni temalar ve altyapılar geliştirdim. *"Tek kişilik dev kadro"* olarak çıktığım bu yolda hâlâ hem kod yazmaya hem de bildiklerimi paylaşmaya devam ediyorum.
 
 ---
 
