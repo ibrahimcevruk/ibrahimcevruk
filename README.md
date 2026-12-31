@@ -7,7 +7,6 @@
 <a href="https://www.youtube.com/@php.dersleri" target="_blank"><img src="https://img.shields.io/badge/YouTube-%40php.dersleri-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 <a href="https://www.udemy.com/user/ibrahim-cevruk-3" target="_blank"><img src="https://img.shields.io/badge/Udemy-E%C4%9Fitimlerim-A435F0?style=for-the-badge&logo=udemy&logoColor=white" alt="Udemy" /></a>
 <a href="https://www.linkedin.com/in/ibrahimcevruk" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-ibrahimcevruk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<img src="https://komarev.com/ghpvc/?username=ibrahimcevruk&color=0ea5e9&style=for-the-badge&label=PROFIL+GORUNTULEME" alt="Profile Views" />
 </p>
 
 ---
